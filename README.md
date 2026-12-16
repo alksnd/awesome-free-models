@@ -167,6 +167,7 @@ Free, open-source web interfaces for chatting with AI models — self-host or us
 | [LobeChat](https://lobehub.com/) | Modern, extensible chat framework with plugin system and multi-provider support. [GitHub](https://github.com/lobehub/lobe-chat) |
 | [Chatbot UI](https://www.chatbotui.com/) | Simple, clean ChatGPT interface. Easy to self-host with any OpenAI-compatible API. ⚠️ Open-source repo unmaintained. [GitHub](https://github.com/mckaywrigley/chatbot-ui) |
 | [NextChat (ChatGPT-Next-Web)](https://github.com/ChatGPTNextWeb/NextChat) | Lightweight cross-platform chat app. Self-host on Vercel or download official desktop/mobile clients. |
+| [unbottled.ai](https://unbottled.ai/en-GLOBAL/story/abliterated-ai-chat) | Multi-model chat with uncensored and abliterated options, a limited recurring guest allowance and a self-hostable edition. [GitHub](https://github.com/techfreaque/next-vibe) |
 
 ---
 
